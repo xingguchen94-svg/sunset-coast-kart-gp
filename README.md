@@ -1,5 +1,11 @@
 # Sunset Coast Kart GP
 
+[![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/xingguchen94-svg/sunset-coast-kart-gp/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/xingguchen94-svg/sunset-coast-kart-gp/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+
+Entered in [Make the best kart racer game](https://make.fun/bounty/best-kart-racer-game-20261222-1600) on [make.fun](https://make.fun).
+
 An original pseudo-3D kart racer that plays offline in a desktop browser.
 Race 7 named rivals over 3 laps on a sunset coastal circuit — harbour
 straight, lighthouse sweeper, palm esses, cliff climb and a beachfront
